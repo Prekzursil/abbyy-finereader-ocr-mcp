@@ -102,7 +102,7 @@ pydantic==2.14.1
     # via
     #   mcp
     #   mcp-types
-pydantic-core==2.50.1
+pydantic-core==2.50.5
     # via pydantic
 pygments==2.21.0
     # via pytest
