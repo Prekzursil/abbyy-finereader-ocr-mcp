@@ -185,5 +185,5 @@ typing-inspection==0.4.5
     # via
     #   mcp
     #   pydantic
-uvicorn==0.54.0 ; sys_platform != 'emscripten'
+uvicorn==0.55.0 ; sys_platform != 'emscripten'
     # via mcp
