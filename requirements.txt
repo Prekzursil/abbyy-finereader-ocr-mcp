@@ -14,7 +14,7 @@ attrs==26.1.0
     #   referencing
 cffi==2.1.1 ; platform_python_implementation != 'PyPy'
     # via cryptography
-click==8.5.0
+click==8.5.1
     # via
     #   jiwer
     #   uvicorn
