@@ -22,7 +22,7 @@ colorama==0.4.6 ; sys_platform == 'win32'
     # via
     #   pytest
     #   tqdm
-coverage==7.17.0
+coverage==7.17.5
     # via pytest-cov
 cryptography==50.0.2
     # via pyjwt
