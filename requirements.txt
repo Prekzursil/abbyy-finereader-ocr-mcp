@@ -108,7 +108,7 @@ pygments==2.21.0
     # via pytest
 pyjwt==2.15.1
     # via mcp
-pymupdf==2.1
+pymupdf==2.2
     # via
     #   abbyy-finereader-ocr-mcp (pyproject.toml)
     #   pymupdf-layout
