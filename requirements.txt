@@ -155,7 +155,7 @@ shapely==2.2.0
     # via rapidocr-onnxruntime
 six==1.17.0
     # via rapidocr-onnxruntime
-sse-starlette==3.5.1
+sse-starlette==3.7.1
     # via mcp
 starlette==1.10.0
     # via
